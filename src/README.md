@@ -39,7 +39,7 @@ Ensure the following are installed:
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com
+git clone https://github.com/staymedia-internship/sm-internship-portal-backend.git
 ```
 
 ### 2. Navigate into the project
@@ -113,7 +113,6 @@ SM-Internship-Backend/
     │   ├── authenticate.js
     │   ├── authorize.js
     │   ├── errorHandler.js
-    │   └── validateRequest.js
     ├── models/
     │   ├── User.js
     │   ├── RefreshToken.js
@@ -129,16 +128,16 @@ SM-Internship-Backend/
     │   │   ├── auth.routes.js
     │   │   ├── auth.schemas.js
     │   │   └── auth.service.js
-    │   ├── users/
-    │   │   ├── user.controller.js
-    │   │   ├── user.routes.js
-    │   │   ├── user.schemas.js
-    │   │   └── user.service.js
-    │   └── internships/
-    │       ├── internship.controller.js
-    │       ├── internship.routes.js
-    │       ├── internship.schemas.js
-    │       └── internship.service.js
+    │   ├── interns/
+    │   │   ├── intern.controller.js
+    │   │   ├── intern.routes.js
+    │   │   ├── intern.schemas.js
+    │   │   └── intern.service.js
+    │   └── contract/
+    │       ├── contract.controller.js
+    │       ├── contract.routes.js
+    │       ├── contract.schemas.js
+    │       └── contract.service.js
     ├── routes/
     │   └── index.js
     ├── services/
@@ -165,7 +164,7 @@ SM-Internship-Backend/
 | `modules/admin` | Administrative controls, user management, and portal oversight |
 | `modules/auth` | Registration, login, token refresh rotation, and logout endpoints |
 | `modules/users` | Intern and user profile operations |
-| `modules/internships` | Internship track creation, listing, and management |
+| `modules/interns` | Internship track creation, listing, and management |
 | `routes` | Central API router aggregator (`index.js`) mounted under `/api` |
 | `services` | Shared cross-module services (e.g., transactional email notifications) |
 | `utils` | Reusable helpers (custom error constructors, response formatters, token utilities, seed script) |
